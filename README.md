@@ -30,7 +30,7 @@ No UI libraries or external state management — just React and JavaScript.
 
 ## 📷 Screenshots
 
-> _Add your game screenshot here — drag and drop in GitHub later_
+<img width="1406" height="830" alt="Screenshot 2025-10-28 at 3 28 46 PM" src="https://github.com/user-attachments/assets/affa1947-40b3-4af7-8978-4727662f3221" />
 
 ---
 
