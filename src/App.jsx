@@ -18,6 +18,7 @@ function App() {
 
   // Calculating the Winner
   const gameStatus = gameStatusFn(gameBoard);
+
   // console.log(gameStatus);
 
   function startNewGame() {
