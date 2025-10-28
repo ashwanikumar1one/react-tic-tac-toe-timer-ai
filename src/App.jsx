@@ -26,6 +26,7 @@ function App() {
   }
 
   function suggestMove() {
+    if (gameStatus) return;
     const suggestedCircleIndex = suggestion(gameBoard);
     // console.log(suggestedCircleIndex);
 
